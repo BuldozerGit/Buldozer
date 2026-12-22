@@ -1,0 +1,14 @@
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\bin\Debug\net9.0\ConsoleApp13.exe
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\bin\Debug\net9.0\ConsoleApp13.deps.json
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\bin\Debug\net9.0\ConsoleApp13.runtimeconfig.json
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\bin\Debug\net9.0\ConsoleApp13.dll
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\bin\Debug\net9.0\ConsoleApp13.pdb
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.AssemblyInfo.cs
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.dll
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\refint\ConsoleApp13.dll
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.pdb
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ConsoleApp13.genruntimeconfig.cache
+C:\Users\user\Documents\Projects\CarComplaints\ConsoleApp13\ConsoleApp13\obj\Debug\net9.0\ref\ConsoleApp13.dll
